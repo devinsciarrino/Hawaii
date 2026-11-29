@@ -12,3 +12,7 @@ Hawaii Short Term Rental Market Analysis
 • Researched and identified potential real estate and short term rental investors, initiated outreach, and secured meetings to present our findings and demonstrate the practical applications of our work.
 
 https://devinsciarrino.github.io/Hawaii/ 
+
+or
+
+https://public.tableau.com/shared/M467RMN5Z?:display_count=n&:origin=viz_share_link
